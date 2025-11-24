@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales - Thème sommeil -->
+    <color name="primary">#5DD5E8</color>
+    <color name="primary_dark">#3DB5C8</color>
+    <color name="primary_light">#7EE5F5</color>
+    <color name="accent">#7ED321</color>
+
+    <!-- Fond gradient bleu nuit -->
+    <color name="background_dark_top">#0A1628</color>
+    <color name="background_dark_mid">#0D1B2A</color>
+    <color name="background_dark_bottom">#071118</color>
+
+    <!-- Texte -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8BA3C1</color>
+    <color name="text_tertiary">#5A6F89</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_dark">#333333</color>
+
+    <!-- Cards - Bleu foncé élégant -->
+    <color name="card_background">#102644</color>
+    <color name="card_background_darker">#0A1936</color>
+    <color name="card_background_light">#1A3557</color>
+    <color name="card_border">#1E4A6F</color>
+    <color name="card_border_subtle">#15354D</color>
+
+    <!-- Graphiques -->
+    <color name="chart_bar_primary">#5DD5E8</color>
+    <color name="chart_bar_secondary">#4AC5D8</color>
+    <color name="chart_line_primary">#7ED321</color>
+    <color name="chart_line_secondary">#6BC41B</color>
+    <color name="chart_background">#0D1F35</color>
+    <color name="chart_grid">#1A3557</color>
+
+    <!-- Qualité du sommeil -->
+    <color name="quality_excellent">#7ED321</color>
+    <color name="quality_good">#5DD5E8</color>
+    <color name="quality_fair">#FFB84D</color>
+    <color name="quality_poor">#FF6B6B</color>
+
+    <!-- UI Elements -->
+    <color name="divider">#1A3557</color>
+    <color name="border">#1E4A6F</color>
+    <color name="error">#FF6B6B</color>
+    <color name="success">#7ED321</color>
+    <color name="warning">#FFB84D</color>
+
+    <!-- Progress -->
+    <color name="progress_track">#1A3557</color>
+    <color name="progress_indicator">#5DD5E8</color>
+
+    <!-- Navigation -->
+    <color name="nav_background">#0D1F35</color>
+    <color name="nav_selected">#5DD5E8</color>
+    <color name="nav_unselected">#4A5F7A</color>
+
+    <!-- Autres -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="background">#0A1628</color>
+
+    <!-- Icons -->
+    <color name="icon_active">#5DD5E8</color>
+    <color name="icon_inactive">#4A5F7A</color>
+</resources>

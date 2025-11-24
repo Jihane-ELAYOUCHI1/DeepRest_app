@@ -1,0 +1,145 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">SleepWell</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_get_started">ابدأ الآن</string>
+
+    <string name="onboarding_slide1_title">مرحبًا بك في SleepWell</string>
+    <string name="onboarding_slide1_description">تتبع نومك وحسّن صحتك</string>
+
+    <string name="onboarding_slide2_title">حدّد أهدافك</string>
+    <string name="onboarding_slide2_description">اضبط أهداف نومك وحققها</string>
+
+    <string name="onboarding_slide3_title">احصل على نصائح</string>
+    <string name="onboarding_slide3_description">استلم توصيات مخصصة لتحسين نومك</string>
+
+    <!-- Authentication -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="create_account">إنشاء حساب</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="email">البريد الإلكتروني</string>
+    <string name="password">كلمة المرور</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="date_of_birth">تاريخ الميلاد</string>
+    <string name="login">دخول</string>
+    <string name="register">تسجيل</string>
+    <string name="forgot_password">هل نسيت كلمة السر؟</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="already_have_account">لديك حساب بالفعل؟</string>
+    <string name="send">إرسال</string>
+
+    <!-- Messages -->
+    <string name="error_fill_all_fields">يرجى ملء جميع الحقول</string>
+    <string name="error_invalid_email">البريد الإلكتروني غير صالح</string>
+    <string name="error_password_too_short">يجب أن تكون كلمة المرور 6 أحرف على الأقل</string>
+    <string name="error_passwords_not_match">كلمتا المرور غير متطابقتين</string>
+    <string name="error_must_be_18">يجب أن يكون عمرك 18 عامًا على الأقل</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح</string>
+    <string name="register_success">تم التسجيل بنجاح</string>
+    <string name="forgot_password_message">أدخل بريدك الإلكتروني لإعادة تعيين كلمة المرور</string>
+    <string name="reset_email_sent">تم إرسال رسالة إعادة التعيين</string>
+
+    <!-- Account -->
+    <string name="logout_confirmation">هل أنت متأكد أنك تريد تسجيل الخروج؟</string>
+    <string name="yes">نعم</string>
+
+    <!-- Dashboard -->
+    <string name="no_data">لا توجد بيانات</string>
+    <string name="no_sleep_data_message">ابدأ بتسجيل جلسات نومك للحصول على إحصائيات ورؤى مخصصة</string>
+    <string name="quality_excellent">ممتاز</string>
+    <string name="quality_good">جيد</string>
+    <string name="quality_fair">متوسط</string>
+    <string name="quality_poor">ضعيف</string>
+
+    <!-- Add Session Dialog -->
+    <string name="error_fill_required_fields">يرجى ملء جميع الحقول المطلوبة</string>
+    <string name="session_saved_successfully">تم حفظ الجلسة بنجاح</string>
+
+    <!-- Goals -->
+    <string name="create_goal">إنشاء هدف</string>
+    <string name="update_goal">تحديث الهدف</string>
+    <string name="goal_saved_successfully">تم حفظ الهدف بنجاح</string>
+    <string name="goal_history">سجل الأهداف</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">لوحة التحكم</string>
+    <string name="nav_goals">الأهداف</string>
+    <string name="nav_tips">النصائح</string>
+    <string name="nav_account">الحساب</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">لوحة التحكم</string>
+    <string name="last_night">ليلة أمس</string>
+    <string name="quality">الجودة</string>
+
+    <string name="weekly_overview">مدة النوم الأسبوعية</string>
+    <string name="quality_trend">تطور جودة النوم</string>
+    <string name="insights">رؤى</string>
+    <string name="insight_example">تنام 30 دقيقة أكثر هذا الأسبوع مقارنة بالأسبوع الماضي!</string>
+
+    <!-- Days of Week -->
+    <string name="mon">الإثنين</string>
+    <string name="tue">الثلاثاء</string>
+    <string name="wed">الأربعاء</string>
+    <string name="thu">الخميس</string>
+    <string name="fri">الجمعة</string>
+    <string name="sat">السبت</string>
+    <string name="sun">الأحد</string>
+
+    <!-- Sleep Session Dialog -->
+    <string name="add_sleep_session">تسجيل جلسة نوم</string>
+    <string name="log_sleep_session">تسجيل جلسة نوم</string>
+    <string name="bedtime">وقت النوم</string>
+    <string name="wake_time">وقت الاستيقاظ</string>
+    <string name="sleep_quality">جودة النوم</string>
+    <string name="notes_optional">ملاحظات (اختياري)</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save_session">حفظ الجلسة</string>
+
+    <!-- Goals -->
+    <string name="goals_title">أهداف النوم</string>
+    <string name="current_goal">الهدف الحالي</string>
+    <string name="target_duration">المدة المستهدفة</string>
+    <string name="target_quality">درجة الجودة المستهدفة</string>
+    <string name="weekly_progress">التقدم الأسبوعي</string>
+    <string name="goal_achieved">تم الإنجاز</string>
+    <string name="save_goal">حفظ الهدف</string>
+    <string name="goals_history">سجل الأهداف</string>
+    <string name="weekly_achievement">الإنجاز الأسبوعي</string>
+    <string name="target_quality_score">درجة الجودة المستهدفة</string>
+    <string name="target_duration_hours">المدة المستهدفة (ساعات)</string>
+
+    <!-- Tips -->
+    <string name="tips_title">نصائح للنوم</string>
+    <string name="tip1_title">بدون شاشة قبل النوم</string>
+    <string name="tip1_description">تجنب استخدام الشاشات قبل النوم بـ 30-60 دقيقة لمساعدة الدماغ على الاسترخاء.</string>
+    <string name="tip2_title">حافظ على البرودة</string>
+    <string name="tip2_description">حافظ على درجة حرارة الغرفة بين 15-19°C لنوم أفضل.</string>
+    <string name="tip3_title">نظام نوم ثابت</string>
+    <string name="tip3_description">اذهب للنوم واستيقظ في نفس الوقت يوميًا حتى في عطلة نهاية الأسبوع.</string>
+    <string name="tip4_title">قلل الكافيين</string>
+    <string name="tip4_description">تجنب الكافيين قبل 6 ساعات من النوم لتفادي اضطرابات النوم.</string>
+    <string name="tip5_title">مارس الرياضة</string>
+    <string name="tip5_description">النشاط البدني يساعدك على النوم أسرع والنوم بعمق.</string>
+    <string name="tip6_title">غرفة مظلمة</string>
+    <string name="tip6_description">استخدم ستائر حاجبة للضوء وأزل مصادر الإضاءة لنوم أفضل.</string>
+    <string name="share_tip">مشاركة</string>
+
+    <!-- Account -->
+    <string name="account_title">حسابي</string>
+    <string name="profile">الملف الشخصي</string>
+    <string name="preferences">الإعدادات</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="notifications_description">استلم تذكيرات وتنبيهات</string>
+    <string name="language">اللغة</string>
+    <string name="logout">تسجيل الخروج</string>
+
+    <string name="notification_bedtime_title">🛏️ تذكير بوقت النوم</string>
+    <string name="notification_bedtime_message">اقترب وقت النوم. ابدأ روتين الاسترخاء للوصول إلى هدف نومك.</string>
+
+    <string name="notification_log_title">📝 لا تنسَ التسجيل!</string>
+    <string name="notification_log_message">كيف كانت ليلتك؟ سجّل جلسة نومك لعرض الإحصائيات.</string>
+</resources>

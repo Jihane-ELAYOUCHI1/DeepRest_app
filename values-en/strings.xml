@@ -1,0 +1,145 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">SleepWell</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+
+    <string name="onboarding_slide1_title">Welcome to SleepWell</string>
+    <string name="onboarding_slide1_description">Track your sleep and improve your health</string>
+
+    <string name="onboarding_slide2_title">Set Your Goals</string>
+    <string name="onboarding_slide2_description">Define your sleep goals and achieve them</string>
+
+    <string name="onboarding_slide3_title">Get Tips</string>
+    <string name="onboarding_slide3_description">Receive personalized recommendations for better sleep</string>
+
+    <!-- Authentication -->
+    <string name="login_title">Login</string>
+    <string name="create_account">Create an account</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="date_of_birth">Date of Birth</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="no_account">No account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="send">Send</string>
+
+    <!-- Messages -->
+    <string name="error_fill_all_fields">Please fill all fields</string>
+    <string name="error_invalid_email">Invalid email</string>
+    <string name="error_password_too_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_not_match">Passwords do not match</string>
+    <string name="error_must_be_18">You must be at least 18 years old</string>
+    <string name="login_success">Login successful</string>
+    <string name="register_success">Registration successful</string>
+    <string name="forgot_password_message">Enter your email to reset your password</string>
+    <string name="reset_email_sent">A reset email has been sent</string>
+
+    <!-- Account -->
+    <string name="logout_confirmation">Are you sure you want to log out?</string>
+    <string name="yes">Yes</string>
+
+    <!-- Dashboard -->
+    <string name="no_data">No data</string>
+    <string name="no_sleep_data_message">Start logging your sleep sessions to view personalized stats and insights</string>
+    <string name="quality_excellent">Excellent</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_fair">Fair</string>
+    <string name="quality_poor">Poor</string>
+
+    <!-- Add Session Dialog -->
+    <string name="error_fill_required_fields">Please fill all required fields</string>
+    <string name="session_saved_successfully">Session saved successfully</string>
+
+    <!-- Goals -->
+    <string name="create_goal">Create Goal</string>
+    <string name="update_goal">Update Goal</string>
+    <string name="goal_saved_successfully">Goal saved successfully</string>
+    <string name="goal_history">Goal History</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_tips">Tips</string>
+    <string name="nav_account">Account</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="last_night">Last Night</string>
+    <string name="quality">Quality</string>
+
+    <string name="weekly_overview">Weekly Sleep Duration</string>
+    <string name="quality_trend">Sleep Quality Trend</string>
+    <string name="insights">Insights</string>
+    <string name="insight_example">You are sleeping 30 minutes more on average this week compared to last week!</string>
+
+    <!-- Days of Week -->
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="fri">Fri</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+
+    <!-- Sleep Session Dialog -->
+    <string name="add_sleep_session">Log Sleep Session</string>
+    <string name="log_sleep_session">Log Sleep Session</string>
+    <string name="bedtime">Bedtime</string>
+    <string name="wake_time">Wake Time</string>
+    <string name="sleep_quality">Sleep Quality</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="cancel">Cancel</string>
+    <string name="save_session">Save Session</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Sleep Goals</string>
+    <string name="current_goal">Current Goal</string>
+    <string name="target_duration">Target Duration</string>
+    <string name="target_quality">Target Quality Score</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="goal_achieved">Achieved</string>
+    <string name="save_goal">Save Goal</string>
+    <string name="goals_history">Goals History</string>
+    <string name="weekly_achievement">Weekly Achievement</string>
+    <string name="target_quality_score">Target Quality Score</string>
+    <string name="target_duration_hours">Target Duration (Hours)</string>
+
+    <!-- Tips -->
+    <string name="tips_title">Sleep Tips</string>
+    <string name="tip1_title">Screen-Free Before Bed</string>
+    <string name="tip1_description">Avoid screens 30-60 minutes before bedtime to help your brain wind down naturally.</string>
+    <string name="tip2_title">Keep It Cool</string>
+    <string name="tip2_description">Maintain your bedroom temperature between 15-19°C (60-67°F) for optimal sleep.</string>
+    <string name="tip3_title">Consistent Schedule</string>
+    <string name="tip3_description">Go to bed and wake up at the same time every day, even on weekends.</string>
+    <string name="tip4_title">Limit Caffeine</string>
+    <string name="tip4_description">Avoid caffeine at least 6 hours before bedtime to prevent sleep disruption.</string>
+    <string name="tip5_title">Exercise Regularly</string>
+    <string name="tip5_description">Regular physical activity can help you fall asleep faster and enjoy deeper sleep.</string>
+    <string name="tip6_title">Dark Environment</string>
+    <string name="tip6_description">Use blackout curtains and remove light sources to create a dark sleep environment.</string>
+    <string name="share_tip">Share</string>
+
+    <!-- Account -->
+    <string name="account_title">My Account</string>
+    <string name="profile">Profile</string>
+    <string name="preferences">Preferences</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_description">Receive reminders and alerts</string>
+    <string name="language">Language</string>
+    <string name="logout">Logout</string>
+
+    <string name="notification_bedtime_title">🛏️ Bedtime Reminder</string>
+    <string name="notification_bedtime_message">It is nearly time to rest. Start your relaxation routine to reach your sleep goal.</string>
+
+    <string name="notification_log_title">📝 Do not Forget to Log!</string>
+    <string name="notification_log_message">How was your night? Log your sleep session to view stats.</string>
+</resources>

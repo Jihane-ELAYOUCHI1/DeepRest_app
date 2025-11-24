@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_tip"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="8dp"
+    app:cardBackgroundColor="@color/card_background"
+    app:strokeWidth="1dp"
+    app:strokeColor="@color/card_border">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header avec icône et titre -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <!-- Icône avec background -->
+            <LinearLayout
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/icon_background"
+                android:gravity="center">
+
+                <ImageView
+                    android:id="@+id/img_tip_icon"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    app:tint="@color/primary" />
+
+            </LinearLayout>
+
+            <!-- Titre -->
+            <TextView
+                android:id="@+id/tv_tip_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:textSize="18sp"
+                android:textColor="@color/text_primary"
+                android:fontFamily="sans-serif-medium"
+                android:lineHeight="24dp" />
+
+        </LinearLayout>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/tv_tip_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:fontFamily="sans-serif"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/divider"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Boutons d'action -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <!-- Bouton Share -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_share_tip"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/share_tip"
+                android:textColor="@color/text_secondary"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="14sp"
+                app:icon="@drawable/ic_share"
+                app:iconTint="@color/text_secondary"
+                app:iconGravity="textStart"
+                app:iconSize="18dp"
+                android:paddingHorizontal="16dp"
+                android:layout_marginEnd="8dp" />
+
+            <!-- Bouton Learn More -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_learn_more"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Learn More"
+                android:textColor="@color/primary"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="14sp"
+                app:backgroundTint="@color/card_background_light"
+                app:icon="@drawable/ic_open_in_new"
+                app:iconTint="@color/primary"
+                app:iconGravity="textEnd"
+                app:iconSize="18dp"
+                app:cornerRadius="12dp"
+                android:paddingHorizontal="20dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

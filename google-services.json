@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "485561956686",
+    "project_id": "sleepwell-44ca2",
+    "storage_bucket": "sleepwell-44ca2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485561956686:android:7b666f645039b22d7f061f",
+        "android_client_info": {
+          "package_name": "com.example.sleepwell"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1gXIyEHyHectWNPd4AQg2pqGLcJ-1FqU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

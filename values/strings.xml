@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">SleepWell</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Passer</string>
+    <string name="onboarding_next">Suivant</string>
+    <string name="onboarding_get_started">Commencer</string>
+
+    <string name="onboarding_slide1_title">Bienvenue sur SleepWell</string>
+    <string name="onboarding_slide1_description">Suivez votre sommeil et améliorez votre santé</string>
+
+    <string name="onboarding_slide2_title">Définissez vos objectifs</string>
+    <string name="onboarding_slide2_description">Fixez vos objectifs de sommeil et atteignez-les</string>
+
+    <string name="onboarding_slide3_title">Obtenez des conseils</string>
+    <string name="onboarding_slide3_description">Recevez des recommandations personnalisées pour mieux dormir</string>
+
+    <!-- Authentication -->
+    <string name="login_title">Connexion</string>
+    <string name="create_account">Créer un compte</string>
+    <string name="username">Nom d\'utilisateur</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="date_of_birth">Date de naissance</string>
+    <string name="login">Se connecter</string>
+    <string name="register">S\'inscrire</string>
+    <string name="forgot_password">Mot de passe oublié?</string>
+    <string name="no_account">Pas de compte?</string>
+    <string name="already_have_account">Vous avez déjà un compte?</string>
+    <string name="send">Envoyer</string>
+
+    <!-- Messages -->
+    <string name="error_fill_all_fields">Veuillez remplir tous les champs</string>
+    <string name="error_invalid_email">Email invalide</string>
+    <string name="error_password_too_short">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="error_passwords_not_match">Les mots de passe ne correspondent pas</string>
+    <string name="error_must_be_18">Vous devez avoir au moins 18 ans</string>
+    <string name="login_success">Connexion réussie</string>
+    <string name="register_success">Inscription réussie</string>
+    <string name="forgot_password_message">Entrez votre email pour réinitialiser votre mot de passe</string>
+    <string name="reset_email_sent">Un email de réinitialisation a été envoyé</string>
+
+    <!-- Account -->
+    <string name="logout_confirmation">Êtes-vous sûr de vouloir vous déconnecter?</string>
+    <string name="yes">Oui</string>
+
+    <!-- Dashboard -->
+    <string name="no_data">Aucune donnée</string>
+    <string name="no_sleep_data_message">Commencez à enregistrer vos sessions de sommeil pour obtenir des statistiques et des insights personnalisés</string>
+    <string name="quality_excellent">Excellent</string>
+    <string name="quality_good">Bon</string>
+    <string name="quality_fair">Moyen</string>
+    <string name="quality_poor">Mauvais</string>
+
+    <!-- Add Session Dialog -->
+    <string name="error_fill_required_fields">Veuillez remplir tous les champs requis</string>
+    <string name="session_saved_successfully">Session enregistrée avec succès</string>
+
+    <!-- Goals -->
+    <string name="create_goal">Créer un objectif</string>
+    <string name="update_goal">Mettre à jour l\'objectif</string>
+    <string name="goal_saved_successfully">Objectif enregistré avec succès</string>
+    <string name="goal_history">Historique des objectifs</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_goals">Objectifs</string>
+    <string name="nav_tips">Conseils</string>
+    <string name="nav_account">Compte</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="last_night">Dernière nuit</string>
+    <string name="quality">Qualité</string>
+
+    <string name="weekly_overview">Durée de sommeil hebdomadaire</string>
+    <string name="quality_trend">Tendance de la qualité du sommeil</string>
+    <string name="insights">Aperçus</string>
+    <string name="insight_example">Vous dormez 30 minutes de plus en moyenne cette semaine par rapport à la semaine dernière !</string>
+
+    <!-- Days of Week -->
+    <string name="mon">Lun</string>
+    <string name="tue">Mar</string>
+    <string name="wed">Mer</string>
+    <string name="thu">Jeu</string>
+    <string name="fri">Ven</string>
+    <string name="sat">Sam</string>
+    <string name="sun">Dim</string>
+
+    <!-- Sleep Session Dialog -->
+    <string name="add_sleep_session">Enregistrer une session de sommeil</string>
+    <string name="log_sleep_session">Enregistrer une session de sommeil</string>
+    <string name="bedtime">Heure du coucher</string>
+    <string name="wake_time">Heure de réveil</string>
+    <string name="sleep_quality">Qualité du sommeil</string>
+    <string name="notes_optional">Notes (Optionnel)</string>
+    <string name="cancel">Annuler</string>
+    <string name="save_session">Enregistrer la session</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Objectifs de sommeil</string>
+    <string name="current_goal">Objectif actuel</string>
+    <string name="target_duration">Durée cible</string>
+    <string name="target_quality">Score de qualité cible</string>
+    <string name="weekly_progress">Progression hebdomadaire</string>
+    <string name="goal_achieved">Atteint</string>
+    <string name="save_goal">Enregistrer l\'objectif</string>
+    <string name="goals_history">Historique des objectifs</string>
+    <string name="weekly_achievement">Réalisation hebdomadaire</string>
+    <string name="target_quality_score">Score de qualité cible</string>
+    <string name="target_duration_hours">Durée cible (heures)</string>
+
+    <!-- Tips -->
+    <string name="tips_title">Conseils pour le sommeil</string>
+    <string name="tip1_title">Pas d\'écran avant le coucher</string>
+    <string name="tip1_description">Évitez les écrans 30 à 60 minutes avant le coucher pour aider votre cerveau à se détendre naturellement.</string>
+    <string name="tip2_title">Gardez une température fraîche</string>
+    <string name="tip2_description">Maintenez la température de votre chambre entre 15 et 19°C pour un sommeil optimal.</string>
+    <string name="tip3_title">Horaire régulier</string>
+    <string name="tip3_description">Couchez-vous et réveillez-vous à la même heure tous les jours, même le week-end.</string>
+    <string name="tip4_title">Limitez la caféine</string>
+    <string name="tip4_description">Évitez la caféine au moins 6 heures avant le coucher pour éviter les perturbations du sommeil.</string>
+    <string name="tip5_title">Faites de l\'exercice régulièrement</string>
+    <string name="tip5_description">Une activité physique régulière peut vous aider à vous endormir plus rapidement et à profiter d\'un sommeil plus profond.</string>
+    <string name="tip6_title">Environnement sombre</string>
+    <string name="tip6_description">Utilisez des rideaux occultants et éliminez les sources de lumière pour créer un environnement de sommeil sombre.</string>
+    <string name="share_tip">Partager</string>
+
+    <!-- Account -->
+    <string name="account_title">Mon compte</string>
+    <string name="profile">Profil</string>
+    <string name="preferences">Préférences</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_description">Recevoir des rappels et des alertes</string>
+    <string name="language">Langue</string>
+    <string name="logout">Déconnexion</string>
+
+    <string name="notification_bedtime_title">🛏️ Rappel de l\'heure de coucher</string>
+    <string name="notification_bedtime_message">Il est bientôt l\'heure de se reposer. Commencez votre routine de relaxation pour atteindre votre objectif de sommeil.</string>
+
+    <string name="notification_log_title">📝 N\'oubliez pas d\'enregistrer !</string>
+    <string name="notification_log_message">Comment s\'est passée votre nuit ? Enregistrez votre session de sommeil pour consulter vos statistiques.</string>
+</resources>
